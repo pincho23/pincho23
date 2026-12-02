@@ -1,8 +1,8 @@
-![mcostas — Desarrollo web y móvil](assets/cover.svg)
+![Martin Costas — Desarrollo web y móvil](assets/cover.svg)
 
 # Hola, soy Martin Costas
 
-Desarrollo aplicaciones web y móviles enfocadas en necesidades cotidianas: organizar las finanzas del hogar y llevar un registro útil del entrenamiento.
+Desarrollo aplicaciones web y móviles enfocadas en necesidades cotidianas: gestionar operaciones comerciales, organizar finanzas del hogar y de viaje, y llevar un registro útil del entrenamiento.
 
 Me interesa construir experiencias claras, cuidar la separación de datos entre usuarios y mantener la continuidad de uso cuando la conexión no acompaña.
 
@@ -10,12 +10,14 @@ Me interesa construir experiencias claras, cuidar la separación de datos entre 
 
 | Proyecto | Problema que aborda | Explorar |
 | :--- | :--- | :--- |
-| **Finanzas en Pareja** | Registro y análisis compartido de movimientos del hogar. | [Ver caso de estudio →](https://github.com/pincho23/finanzas-en-pareja-portafolio) |
+| **Santy’s Boutique** | Gestión de catálogo, ventas e inventario por sucursal. | [Ver caso de estudio →](https://github.com/pincho23/santys-boutique-portafolio) |
+| **Gastos Viaje** | Caja compartida en múltiples monedas, registro sin conexión y reportes Excel. | [Ver caso de estudio →](https://github.com/pincho23/gastos-viaje-portafolio) |
+| **Finanzas en Pareja** | Movimientos del hogar y presupuesto mensual por categorías. | [Ver caso de estudio →](https://github.com/pincho23/finanzas-en-pareja-portafolio) |
 | **Ritmo Gym** | Diario de entrenamiento, historial y seguimiento del progreso. | [Ver caso de estudio →](https://github.com/pincho23/ritmo-gym-portafolio) |
 
 ### Tecnologías con las que trabajo
 
-**Expo · React Native · TypeScript · Supabase · Python · Django**
+**React · React Native · Expo · TypeScript · Supabase · PostgreSQL · Firebase · Python · Django**
 
 ### Cómo abordo los proyectos
 
